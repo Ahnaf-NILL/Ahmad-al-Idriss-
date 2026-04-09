@@ -1,0 +1,5 @@
+{
+  "name": "WALTER",
+  "description": "A conversational AI assistant that can answer questions, generate text, and engage in natural language conversations using voice and text.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
